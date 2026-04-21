@@ -1,0 +1,25 @@
+{
+  "name": "umroh-premium",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "framer-motion": "^6.5.1",
+    "lucide-react": "^1.8.0",
+    "next": "^12.3.7",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.0",
+    "eslint": "10.2.1",
+    "eslint-config-next": "16.2.4",
+    "postcss": "^8.5.10",
+    "tailwindcss": "^3.4.4"
+  }
+}

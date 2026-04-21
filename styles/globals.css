@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================
+   BASE RESET + THEME
+========================= */
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  scroll-behavior: smooth;
+}
+
+/* Background utama (gradient biru muda) */
+body {
+  @apply bg-gradient-to-b from-blue-100 via-white to-blue-50 text-gray-800;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Link default */
+a {
+  @apply text-gray-700 no-underline transition;
+}
+
+a:hover {
+  @apply text-primary;
+}
+
+/* =========================
+   CUSTOM UTILITIES
+========================= */
+
+/* Container biar rapi */
+.container-custom {
+  @apply max-w-6xl mx-auto px-6;
+}
+
+/* Section spacing */
+.section {
+  @apply py-20;
+}
+
+/* Judul section */
+.section-title {
+  @apply text-3xl md:text-4xl font-bold text-primary text-center;
+}
+
+/* Sub text */
+.section-subtitle {
+  @apply text-gray-600 text-center mt-4 max-w-2xl mx-auto;
+}
+
+/* Card style */
+.card {
+  @apply bg-white rounded-2xl shadow-md p-6 border transition hover:shadow-lg;
+}
+
+/* Button primary */
+.btn-primary {
+  @apply bg-primary text-white px-6 py-3 rounded-xl shadow hover:scale-105 transition;
+}
+
+/* Button outline */
+.btn-outline {
+  @apply border border-primary text-primary px-6 py-3 rounded-xl hover:bg-primary hover:text-white transition;
+}
+
+/* =========================
+   NAVBAR FIX
+========================= */
+
+/* Biar teks navbar tetap kebaca */
+.nav-link {
+  @apply text-gray-700 hover:text-primary transition;
+}
+
+/* =========================
+   SCROLLBAR (optional biar keren)
+========================= */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #0ea5e9;
+  border-radius: 10px;
+}
